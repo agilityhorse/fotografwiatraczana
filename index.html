@@ -32,7 +32,6 @@
       content="Zdjęcia do dokumentów od ręki, zdjęcia cyfrowe i analogowe, reprodukcje, porcelana, skanowanie. Rondo Wiatraczna, Warszawa Praga Grochów."
     />
     <meta property="og:locale" content="pl_PL" />
-    <!-- TODO: wgraj plik images/og-image.webp (1200×630px) i odkomentuj poniższe -->
     <meta
       property="og:image"
       content="https://fotograf-grochow.pl/images/og-image.webp"
@@ -55,7 +54,7 @@
         "name": "FOTO GRAF Studio Fotograficzne",
         "description": "Studio fotograficzne FOTO GRAF działające od 1989 roku na Grochowie w Warszawie. Zdjęcia do dokumentów od ręki, zdjęcia cyfrowe i analogowe, zdjęcia na porcelanie, reprodukcje, retusz starych zdjęć, skanowanie, ksero, wydruk.",
         "url": "https://fotograf-grochow.pl/",
-        "telephone": "+48-880-278-974" /* TODO: wpisz prawdziwy numer telefonu */,
+        "telephone": "+48-880-278-974",
         "priceRange": "$$",
         "image": "https://fotograf-grochow.pl/images/og-image.webp" /* TODO: wgraj plik images/og-image.webp (1200×630px) */,
         "address": {
@@ -1571,7 +1570,7 @@
         <div class="logo-text">FOTO<span> GRAF</span></div>
       </a>
       <nav aria-label="Nawigacja główna">
-        <a href="#home">
+        <a href="#home" aria-label="Strona główna FOTO GRAF">
           <svg class="nav-icon" viewBox="0 0 24 24" fill="currentColor">
             <path
               d="M10.55 2.533a2.25 2.25 0 012.9 0l6.75 5.695c.508.427.8 1.056.8 1.72V19.75A2.25 2.25 0 0118.75 22H15.5a1 1 0 01-1-1v-4.5h-5V21a1 1 0 01-1 1H5.25A2.25 2.25 0 013 19.75V9.948c0-.664.292-1.293.8-1.72l6.75-5.695z"
@@ -1597,7 +1596,11 @@
     </header>
 
     <div class="mobile-menu" id="mobileMenu" role="navigation">
-      <a href="#home" onclick="closeMenu()">
+      <a
+        href="#home"
+        onclick="closeMenu()"
+        aria-label="Strona główna FOTO GRAF"
+      >
         <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
           <path
             d="M10.55 2.533a2.25 2.25 0 012.9 0l6.75 5.695c.508.427.8 1.056.8 1.72V19.75A2.25 2.25 0 0118.75 22H15.5a1 1 0 01-1-1v-4.5h-5V21a1 1 0 01-1 1H5.25A2.25 2.25 0 013 19.75V9.948c0-.664.292-1.293.8-1.72l6.75-5.695z"
@@ -1679,7 +1682,6 @@
           class="hero-photo-side"
           aria-label="Profesjonalne zdjęcie do dokumentu — studio FOTO GRAF Warszawa Grochów"
         >
-          <!-- TODO: zastąp src poniżej lokalnym plikiem: images/hero-portret.webp -->
           <img
             src="images/hero-portret.webp"
             alt="Zdjęcie do dokumentów Warszawa Grochów studio fotograficzne FOTO GRAF"
@@ -1927,7 +1929,6 @@
                 </div>
               </div>
               <div class="about-studio-photo">
-                <!-- TODO: zastąp src poniżej lokalnym plikiem: images/studio-wnetrze.webp -->
                 <img
                   src="images/studio-wnetrze.webp"
                   alt="Wnętrze studia fotograficznego FOTO GRAF Grochów Warszawa"
@@ -2372,14 +2373,10 @@
 
           <div class="contact-full">
             <!-- MAPA pełna szerokość -->
-            <div
-              class="contact-map-wrap reveal"
-              aria-label="Mapa dojazdu do studia FOTO GRAF przy Rondzie Wiatraczna w Warszawie"
-            >
-              <!-- TODO: wklej tutaj swój embed z Google Maps:
-           Wejdź na maps.google.com → znajdź studio → Udostępnij → Umieść mapę → skopiuj src="" z iframe -->
+            <div class="contact-map-wrap reveal">
               <iframe
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4480.163544598541!2d21.08574473636951!3d52.246534155729265!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x471ecdc0839aa11d%3A0x574c2d40c1fe2912!2sFoto%20Graf!5e0!3m2!1spl!2spl!4v1773409765497!5m2!1spl!2spl"
+                title="Mapa lokalizacji FOTO GRAF Warszawa Grochów Rondo Wiatraczna"
                 width="600"
                 height="450"
                 style="border: 0"
@@ -2391,7 +2388,6 @@
 
             <!-- Przycisk wyznacz trasę pod mapą -->
             <div class="contact-below-map">
-              <!-- TODO: zamień destination= na dokładny adres studia lub współrzędne GPS -->
               <a
                 href="https://www.google.com/maps/dir/?api=1&destination=ul.+Kobielska+23,+Warszawa"
                 target="_blank"
@@ -2424,7 +2420,6 @@
                 </div>
                 <div>
                   <div class="contact-block-label">Telefon</div>
-                  <!-- TODO: wpisz prawdziwy numer telefonu w href i w treści -->
                   <a
                     href="tel:+48880278974"
                     class="contact-block-val"
@@ -2444,8 +2439,7 @@
                 <div>
                   <div class="contact-block-label">Adres</div>
                   <span class="contact-block-val" itemprop="address"
-                    >Kobielska 23<br />
-                    04-359 Warszawa (Grochów)</span
+                    >Kobielska 23<br />04-359 Warszawa (Grochów)</span
                   >
                 </div>
               </div>
